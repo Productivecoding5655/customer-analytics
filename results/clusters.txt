@@ -1,0 +1,5 @@
+Number of samples per cluster:
+------------------------------
+Cluster 0: 393 samples
+Cluster 1: 44 samples
+Cluster 2: 3 samples

@@ -1,0 +1,1 @@
+Insight 1: The total number of customers analyzed is 440. The median total spend across all categories is 27492.00.
