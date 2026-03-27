@@ -1,7 +1,7 @@
 # Customer Analytics Big Data Pipeline
 
 Team Members:
-- Member 1 Name Radwa Emad (22100142)
+- Name Radwa Emad 
 
 ## Overview
 This project processes a raw customer dataset (`wholesale_customers.csv`) through an end-to-end data pipeline running inside a Docker container. The pipeline performs ingestion, preprocessing, analytics, visualization, and clustering.
@@ -53,4 +53,4 @@ After running `summary.sh`, the `results/` folder will contain:
 - `clusters.txt`
 
 ![Screen Shot of results folder](image.png)
-![Screen Shot of generated plots](image-1.png)
+![Screen Shot of generated plots](results/summary_plot.png)
