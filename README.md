@@ -27,7 +27,6 @@ Start the container interactively in the background (detached):
 ```bash
 docker run -itd --name bigdata_container bigdata_pipeline
 ```
-*(Note: It starts an interactive bash shell as per instructions: `CMD ["/bin/bash"]`)*
 
 ### 3. Execute the Pipeline
 Run the ingest script inside the running container, passing the raw dataset:
