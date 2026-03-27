@@ -54,3 +54,7 @@ After running `summary.sh`, the `results/` folder will contain:
 
 ![Screen Shot of results folder](image.png)
 ![Screen Shot of generated plots](results/summary_plot.png)
+
+1. GitHub Repository Link: https://github.com/Productivecoding5655/customer-analytics
+
+2. Docker Hub Image Link: https://hub.docker.com/r/productivecoding5655/bigdata_pipeline
